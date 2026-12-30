@@ -1,16 +1,18 @@
-## Hi there 👋
+# Bandar Aljabr
 
-<!--
-**BandarAljabr/BandarAljabr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Middleware & Integration Engineer** — Riyadh
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Oracle Integration Cloud
+- OCI API Gateway
+- webMethods
+- ESB
+- REST / SOAP / GraphQL
+- OAuth / JWT / HMAC
+- XSLT
+- ETL
+
+## Projects
+
+- [base64-file-tool](https://github.com/BandarAljabr/base64-file-tool) — Base64 encoding and decoding for files of any type.
